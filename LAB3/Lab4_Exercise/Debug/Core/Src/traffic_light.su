@@ -1,0 +1,4 @@
+traffic_light.c:26:6:show_color	16	static
+traffic_light.c:50:6:display7SEG	24	static
+traffic_light.c:77:6:update7SEG	16	static
+traffic_light.c:105:6:scan7SEG	8	static
